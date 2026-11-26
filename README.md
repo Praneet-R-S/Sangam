@@ -466,8 +466,8 @@ erDiagram
 **Needs:** Python 3.12 · Node 20.19+ · ~2 GB free for PyTorch.
 
 ```bash
-git clone https://github.com/moulishk2205/SANGAM.git
-cd SANGAM
+git clone https://github.com/Praneet-R-S/Sangam.git
+cd Sangam
 ```
 
 **Terminal 1: the engine** (API on `:8001`)
@@ -559,6 +559,6 @@ The bolt that runs through every example above, `NMC-5306-SS-0100-ADT`, is an M1
 **SANGAM** (संगम) means *confluence*: the place where rivers meet without any of them ceasing to exist.<br>
 Many organisations' material streams joining into one identity, every original code still intact.
 
-<sub>Built by <a href="https://github.com/moulishk2205"><b>Chandramoulishwarar</b></a> for Smart India Hackathon 2026 · problem statement SIH26099</sub>
+<sub>Built by <a href="https://github.com/Praneet-R-S"><b>Praneet Repakula</b></a> for Smart India Hackathon 2026 · problem statement SIH26099</sub>
 
 </div>

@@ -14,7 +14,7 @@
 # SHA-256 for each is pinned in datasets/flis/MANIFEST.json.
 set -euo pipefail
 
-REPO="${SANGAM_REPO:-moulishk2205/SANGAM}"
+REPO="${SANGAM_REPO:-Praneet-R-S/Sangam}"
 TAG="${SANGAM_DATA_TAG:-data-v1}"
 BASE="https://github.com/${REPO}/releases/download/${TAG}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

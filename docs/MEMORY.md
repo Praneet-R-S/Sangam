@@ -436,7 +436,7 @@ UI and the schema endpoint say. Do not upgrade the claim in a pitch.
   data in git is the generated training set in `datasets/training/` and the
   clean snapshot `db/sangam_seed.db`.
 - Never run a broad `git add -A` from the home directory.
-- Commits are authored by Chandramoulishwarar (`moulishk2205`) — the sole
+- Commits are authored by Praneet Repakula (`Praneet-R-S`) — the sole
   contributor. The repo-local git identity is set to that account.
 - Verify claims by running things. The numbers in §3 come from
   `scripts/evaluate.py`, not from memory.
