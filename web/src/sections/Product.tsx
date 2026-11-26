@@ -14,10 +14,10 @@ import { RollingNumber } from '../components/RollingNumber'
 
 /** Measured by scripts/evaluate.py on the demonstration corpus. Not estimates. */
 const METRICS = [
-  { v: '96.33%', l: 'recall@1', n: 'hybrid retrieval, 300 probes' },
-  { v: '99.06%', l: 'F1', n: 'match verdict vs construction ground truth' },
+  { v: '96.67%', l: 'recall@1', n: 'hybrid retrieval, 300 probes' },
+  { v: '97.71%', l: 'F1', n: 'match verdict vs construction ground truth' },
   { v: '2,392', l: 'vetoes', n: 'all at text similarity ≥ 0.85' },
-  { v: '14.5 ms', l: 'p95 latency', n: 'end-to-end, per record' },
+  { v: '17.6 ms', l: 'p95 latency', n: 'end-to-end, per record' },
 ]
 
 export function Product() {

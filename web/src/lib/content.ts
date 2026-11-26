@@ -90,7 +90,7 @@ export const PIPELINE = [
   { stage: 'Retrieve',         note: 'lexical and dense channels, fused by reciprocal rank' },
   { stage: 'Compare',          note: 'agree · disagree · unknown, per attribute' },
   { stage: 'Veto',             note: 'a gate, not a weight' },
-  { stage: 'Score',            note: '0.85 attribute agreement + 0.15 text' },
+  { stage: 'Score',            note: '12-feature model, isotonic-calibrated' },
   { stage: 'Decide',           note: 'match · near · review · distinct' },
 ]
 
@@ -101,8 +101,8 @@ export const VALIDATION = {
     { value: '600',   label: 'canonical specifications' },
     { value: '300',   label: 'probe descriptions' },
   ],
-  recall: { hybrid: 94.3, lexical: 79.7, gain: '+14.7' },
-  veto: { total: '2,408', similar: '2,399' },
+  recall: { hybrid: 96.67, lexical: 86.33, gain: '+10.34' },
+  veto: { total: '2,392', similar: '2,392' },
 }
 
 export const FUTURE = [

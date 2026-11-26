@@ -31,7 +31,7 @@ export function RollingNumber({
   delay = 0,
   className = '',
 }: {
-  /** The final string, formatted exactly as it should read: "96.33%", "2,392", "14.5 ms". */
+  /** The final string, formatted exactly as it should read: "96.67%", "2,392", "17.6 ms". */
   value: string
   duration?: number
   delay?: number
