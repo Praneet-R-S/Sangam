@@ -9,6 +9,8 @@ ran ahead of the authorisation check.
 """
 from __future__ import annotations
 
+import time
+
 import pytest
 from sqlalchemy import create_engine, select
 from sqlalchemy.orm import sessionmaker
@@ -176,7 +178,14 @@ def test_as_of_answers_what_a_code_meant_earlier(db):
     first = service.propose(db, actor=a, source_record_id="R1", canonical_id="NMC-1",
                             confidence=0.9, evidence={}, engine_decision="MATCH")
     service.approve(db, actor=a, mapping_id=first.id, note="ok")
+    # `as_of` is inclusive (effective_from <= when) and returns the latest such
+    # row, so midpoint has to fall strictly between the two events. Without the
+    # pauses the remap can land in the same clock tick as midpoint and win the
+    # ordering — on Windows the timer granularity makes that the common case
+    # rather than a rare race.
+    time.sleep(0.05)
     midpoint = utcnow()
+    time.sleep(0.05)
     service.remap(db, actor=a, source_record_id="R1", canonical_id="NMC-2", note="x")
 
     assert service.as_of(db, "R1", midpoint).canonical_id == "NMC-1"
